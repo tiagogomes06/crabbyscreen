@@ -36,6 +36,22 @@ CrabbyScreen makes your Windows PC show up as an AirPlay screen. Open Control Ce
 - **Pay once.** €10 for a lifetime licence on up to 3 of your PCs. No account, no subscription.
 - **Written in Rust.** Each device runs in its own task, so one bad session does not take the app down.
 
+## Screenshots
+
+<p align="center">
+  <img src="assets/idle.png" alt="CrabbyScreen waiting for a device, visible on the network" height="430">
+  &nbsp;&nbsp;
+  <img src="assets/mirroring.png" alt="CrabbyScreen mirroring an iPhone home screen" height="430">
+</p>
+
+<p align="center">
+  <img src="assets/installer.png" alt="The CrabbyScreen installer" height="430">
+  &nbsp;&nbsp;
+  <img src="assets/settings.png" alt="CrabbyScreen settings" height="430">
+  &nbsp;&nbsp;
+  <img src="assets/tray-panel.png" alt="CrabbyScreen menu in the Windows notification area" width="200">
+</p>
+
 ## How to use it
 
 1. Install CrabbyScreen on a PC with Windows 10 or 11 (64-bit) and activate it with your licence key.
