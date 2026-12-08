@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Licence, payment or refund
+    url: https://crabbyscreen.com/support
+    about: Anything about your licence key or a payment goes by email, so your details stay private.
+  - name: The iPhone cannot find the PC
+    url: https://crabbyscreen.com/support
+    about: The support page has a network check that solves most connection problems.

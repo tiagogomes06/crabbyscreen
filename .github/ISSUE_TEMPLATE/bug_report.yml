@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in CrabbyScreen does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please do not include your licence key or your email address.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: CrabbyScreen version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      placeholder: iPhone 15, iOS 18.2
+    validations:
+      required: true
+  - type: textarea
+    id: network
+    attributes:
+      label: Network
+      description: Router model, Wi-Fi or cable, guest network or not, if you know.
