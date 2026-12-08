@@ -13,12 +13,14 @@
 
 <p align="center">
   <a href="https://crabbyscreen.com"><b>Website</b></a> ·
+  <a href="https://crabbyscreen.com/releases/CrabbyScreen-Setup-1.0.1.exe">Download 1.0.1</a> ·
   <a href="https://crabbyscreen.com/buy">Buy · €10 once</a> ·
   <a href="https://crabbyscreen.com/quick-start">Quick start</a> ·
   <a href="https://crabbyscreen.com/support">Support</a>
 </p>
 
 <p align="center">
+  <img alt="Version 1.0.1" src="https://img.shields.io/badge/version-1.0.1-f5352c?style=flat-square">
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0b0b0f?style=flat-square">
   <img alt="Written in Rust" src="https://img.shields.io/badge/written%20in-Rust-f5352c?style=flat-square">
   <img alt="€10 once" src="https://img.shields.io/badge/price-%E2%82%AC10%20once-0b0b0f?style=flat-square">
@@ -35,6 +37,18 @@ CrabbyScreen makes your Windows PC show up as an AirPlay screen. Open Control Ce
 - **Stays on your network.** Video and sound travel only between your device and your PC.
 - **Pay once.** €10 for a lifetime licence on up to 3 of your PCs. No account, no subscription.
 - **Written in Rust.** Each device runs in its own task, so one bad session does not take the app down.
+
+## What works today
+
+- Screen mirroring from an iPhone or iPad, in a window that follows rotation, with sound.
+- Music sent to the PC speakers, with title, artist and cover.
+- A 4-digit access code, so only people in the room can connect.
+- One-click recording to MP4, and a screenshot of the current frame with **Ctrl+S**.
+- Full screen (**F11** or double-click) and always on top.
+- A network check that explains why the phone cannot see the PC and offers the fix.
+- A tray icon, start with Windows, and automatic updates.
+
+Still on the way: sending a single video or photo, and several devices side by side. The full list, with the status of each part, is on the [Features](https://crabbyscreen.com/features) page.
 
 ## Screenshots
 
@@ -54,7 +68,7 @@ CrabbyScreen makes your Windows PC show up as an AirPlay screen. Open Control Ce
 
 ## How to use it
 
-1. Install CrabbyScreen on a PC with Windows 10 or 11 (64-bit) and activate it with your licence key.
+1. [Download the installer](https://crabbyscreen.com/releases/CrabbyScreen-Setup-1.0.1.exe) on a PC with Windows 10 or 11 (64-bit), run it and activate the app with your [licence key](https://crabbyscreen.com/buy). The installer needs no administrator account.
 2. Put the iPhone or iPad on the same Wi-Fi network as the PC.
 3. On the device, open **Control Centre → Screen Mirroring** and choose your PC.
 
@@ -79,7 +93,13 @@ The app goes online for two things only: to check your licence, and to check whe
 
 ## Releases
 
-Installers are published on [crabbyscreen.com](https://crabbyscreen.com), and each version is listed in the [changelog](CHANGELOG.md). The first public installer is not out yet.
+The current version is **1.0.1**.
+
+| File | Size | SHA-256 |
+| --- | --- | --- |
+| [CrabbyScreen-Setup-1.0.1.exe](https://crabbyscreen.com/releases/CrabbyScreen-Setup-1.0.1.exe) | 29 MB | `e8d46fb9f43c380fb4571bcf3c75b53a01ef2abb93b31edd4b4fa7adb7b831da` |
+
+The app updates itself: it checks for a new version and installs it only if the signature is valid. Every version is listed in the [changelog](CHANGELOG.md).
 
 ## Reporting a problem
 
